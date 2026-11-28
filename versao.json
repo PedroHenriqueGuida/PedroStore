@@ -1,18 +1,18 @@
 {
- "versao": "1.41",
- "codigo": 42,
- "notas": "Downloads agora nos Releases da PedroStore, com página de download e links fixos.",
+ "versao": "1.42",
+ "codigo": 43,
+ "notas": "Barra de vida grudada no chefão e placar que fica transparente quando algo passa por baixo.",
  "android": {
-  "codigo": 42,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.41/PedroOS.apk",
-  "tamanho": 29819740,
-  "sha256": "a45822dcf72e422d284b1faf644f3715eaefaf102dc98875c51f99cc83002863"
+  "codigo": 43,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.42/PedroOS.apk",
+  "tamanho": 29823836,
+  "sha256": "facaa73e5a52afb484902dc44ae376725a4a63cacd662ad410b3032d0dee1c01"
  },
  "windows": {
-  "codigo": 42,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.41/PedroOS-windows.zip",
-  "tamanho": 41309583,
-  "sha256": "2a37879f962f8cf9d158e8238ab9e0116eac0a20febfa0ff688906ddf215ca29"
+  "codigo": 43,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.42/PedroOS-windows.zip",
+  "tamanho": 41311945,
+  "sha256": "8073aa44d53a549c81481300e681a1f02565168f69a2cea50515ca95ac2da7b6"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
