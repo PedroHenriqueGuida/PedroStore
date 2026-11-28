@@ -1,17 +1,18 @@
 {
- "versao": "1.40",
- "codigo": 41,
- "notas": "Come-come persegue a nave e morde ícones; chefões mais resistentes a cada fase.",
+ "versao": "1.41",
+ "codigo": 42,
+ "notas": "Downloads agora nos Releases da PedroStore, com página de download e links fixos.",
  "android": {
-  "codigo": 41,
-  "url": "https://pedrohenriqueguida.github.io/PedroStore/baixar/PedroOS-1.40.apk",
+  "codigo": 42,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.41/PedroOS.apk",
   "tamanho": 29819740,
-  "sha256": "e56b2c6baa724b6e17d75560adeeab743eb737e5d55476495ea1811f9317d84b"
+  "sha256": "a45822dcf72e422d284b1faf644f3715eaefaf102dc98875c51f99cc83002863"
  },
  "windows": {
-  "codigo": 41,
-  "url": "https://pedrohenriqueguida.github.io/PedroStore/baixar/PedroOS-1.40-windows.zip",
-  "tamanho": 41309587,
-  "sha256": "6eebaaf0e2bd55e386af5e8a22e9821dc220fce581e3f7f0289386d26b9d0173"
- }
+  "codigo": 42,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.41/PedroOS-windows.zip",
+  "tamanho": 41309583,
+  "sha256": "2a37879f962f8cf9d158e8238ab9e0116eac0a20febfa0ff688906ddf215ca29"
+ },
+ "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
