@@ -1,0 +1,1 @@
+Barra de vida grudada no chefão e placar que fica transparente quando algo passa por baixo.
