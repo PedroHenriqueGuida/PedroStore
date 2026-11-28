@@ -1,17 +1,17 @@
 {
- "versao": "1.39",
- "codigo": 40,
- "notas": "Perder um coração zera as armas e o inventário.",
+ "versao": "1.40",
+ "codigo": 41,
+ "notas": "Come-come persegue a nave e morde ícones; chefões mais resistentes a cada fase.",
  "android": {
-  "codigo": 40,
-  "url": "https://pedrohenriqueguida.github.io/PedroStore/baixar/PedroOS-1.39.apk",
+  "codigo": 41,
+  "url": "https://pedrohenriqueguida.github.io/PedroStore/baixar/PedroOS-1.40.apk",
   "tamanho": 29819740,
-  "sha256": "5cfdd5267ad7645f71b4235be47be272443ca76848971b98acdfbf48040b24bf"
+  "sha256": "e56b2c6baa724b6e17d75560adeeab743eb737e5d55476495ea1811f9317d84b"
  },
  "windows": {
-  "codigo": 40,
-  "url": "https://pedrohenriqueguida.github.io/PedroStore/baixar/PedroOS-1.39-windows.zip",
-  "tamanho": 41308327,
-  "sha256": "762a9b1b83c3ade4f7eecbfb640511505424c61eb88e94e2fc18af32bbaa121e"
+  "codigo": 41,
+  "url": "https://pedrohenriqueguida.github.io/PedroStore/baixar/PedroOS-1.40-windows.zip",
+  "tamanho": 41309587,
+  "sha256": "6eebaaf0e2bd55e386af5e8a22e9821dc220fce581e3f7f0289386d26b9d0173"
  }
 }
