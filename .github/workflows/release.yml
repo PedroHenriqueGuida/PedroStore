@@ -1,0 +1,29 @@
+# Cria o Release de uma versão do PedroOS.
+# O script tools/publicar_versao.sh (no repositório do PedroOS) envia o APK e o
+# zip do Windows num ramo temporário "envio/vX.Y"; este robô cria o Release vX.Y
+# com os arquivos (nomes fixos, para o link "última versão" nunca quebrar) e
+# apaga o ramo temporário — assim os instaláveis não ficam no histórico do git.
+name: Release do PedroOS
+on:
+  push:
+    branches: ["envio/**"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Criar o Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER="${GITHUB_REF_NAME#envio/}"
+          NOTAS="$(cat envio/NOTAS.txt 2>/dev/null || echo "PedroOS $VER")"
+          gh release delete "$VER" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$VER" envio/PedroOS.apk envio/PedroOS-windows.zip \
+            --title "PedroOS $VER" --notes "$NOTAS" --latest --target "$GITHUB_SHA"
+      - name: Apagar o ramo temporário
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${GITHUB_REF_NAME}"
