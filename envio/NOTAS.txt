@@ -1,0 +1,1 @@
+A tela inicial da Nave agora cabe em telas pequenas (botões não somem mais).
