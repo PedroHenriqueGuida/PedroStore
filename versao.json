@@ -1,18 +1,18 @@
 {
- "versao": "1.47",
- "codigo": 48,
- "notas": "Atualização de manutenção: no Windows, traz o plugin que deixa o jogo em dupla pela internet ligar direto.",
+ "versao": "1.48",
+ "codigo": 49,
+ "notas": "A tela inicial da Nave agora cabe em telas pequenas (botões não somem mais).",
  "android": {
-  "codigo": 48,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.47/PedroOS.apk",
+  "codigo": 49,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.48/PedroOS.apk",
   "tamanho": 33252809,
-  "sha256": "d0f71edb7252ca5d8e3e0816dce98129536ef448cc71ee5031268770133b388b"
+  "sha256": "125527fc546b63ab2a214cf86e7ae76ac1259501f54721f395303d7926ea16c8"
  },
  "windows": {
-  "codigo": 48,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.47/PedroOS-windows.zip",
-  "tamanho": 42966497,
-  "sha256": "8830be61e9c5ac4ecc81c036704be18849fc9a45dd82d943a3dcc3f611e96b66"
+  "codigo": 49,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.48/PedroOS-windows.zip",
+  "tamanho": 42967164,
+  "sha256": "6adad28acee6979970a2c721fe381e9c4e98abf3ce6f26e197becebf6407cbba"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
