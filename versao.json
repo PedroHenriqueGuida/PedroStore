@@ -1,18 +1,18 @@
 {
- "versao": "1.46",
- "codigo": 47,
- "notas": "Jogar junto pela internet agora liga direto também no app (Android e Windows).",
+ "versao": "1.47",
+ "codigo": 48,
+ "notas": "Atualização de manutenção: no Windows, traz o plugin que deixa o jogo em dupla pela internet ligar direto.",
  "android": {
-  "codigo": 47,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.46/PedroOS.apk",
+  "codigo": 48,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.47/PedroOS.apk",
   "tamanho": 33252809,
-  "sha256": "b0d62301945042a39ee13d652fcfa090094ce9fb4733d1f7e132c866ee60f458"
+  "sha256": "d0f71edb7252ca5d8e3e0816dce98129536ef448cc71ee5031268770133b388b"
  },
  "windows": {
-  "codigo": 47,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.46/PedroOS-windows.zip",
-  "tamanho": 42966508,
-  "sha256": "dd9524c02ecd838443704132e02141ea9bbf4dfaf1f6c1feb10fde88a72ffa00"
+  "codigo": 48,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.47/PedroOS-windows.zip",
+  "tamanho": 42966497,
+  "sha256": "8830be61e9c5ac4ecc81c036704be18849fc9a45dd82d943a3dcc3f611e96b66"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
