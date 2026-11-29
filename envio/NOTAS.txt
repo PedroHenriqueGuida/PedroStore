@@ -1,0 +1,1 @@
+Jogando em dupla, cada nave tem a sua arma, escudo e bombas. Convite volta a funcionar depois de a conexão cair.
