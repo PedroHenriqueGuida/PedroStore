@@ -1,18 +1,18 @@
 {
- "versao": "1.43",
- "codigo": 44,
- "notas": "Jogar junto no Wi-Fi: chame um amigo da mesma rede pelo botão Jogar junto na Nave.",
+ "versao": "1.44",
+ "codigo": 45,
+ "notas": "Jogar junto pela internet: a lista mostra quem está no mesmo Wi-Fi e quem está online.",
  "android": {
-  "codigo": 44,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.43/PedroOS.apk",
-  "tamanho": 29844481,
-  "sha256": "52ca30644086667dccff2711a76aecb2a57e513cb811405a75bf50eb9d91bd07"
+  "codigo": 45,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.44/PedroOS.apk",
+  "tamanho": 29861034,
+  "sha256": "74100585e8bcba089028e581118304b996f15366ebfac04b4aa7a007e17ecc2e"
  },
  "windows": {
-  "codigo": 44,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.43/PedroOS-windows.zip",
-  "tamanho": 41334266,
-  "sha256": "9d2a577d234be0691fa74495c17c2e99d9609a9b1c57831e0fae156f755f7c5e"
+  "codigo": 45,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.44/PedroOS-windows.zip",
+  "tamanho": 41348496,
+  "sha256": "34d1473e27c9f0241a93ab7161e541d53b4527598e9fd735355fe0e25a91d085"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
