@@ -1,0 +1,1 @@
+Atualização de manutenção: no Windows, traz o plugin que deixa o jogo em dupla pela internet ligar direto.
