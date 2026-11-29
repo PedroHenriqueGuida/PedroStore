@@ -1,18 +1,18 @@
 {
- "versao": "1.42",
- "codigo": 43,
- "notas": "Barra de vida grudada no chefão e placar que fica transparente quando algo passa por baixo.",
+ "versao": "1.43",
+ "codigo": 44,
+ "notas": "Jogar junto no Wi-Fi: chame um amigo da mesma rede pelo botão Jogar junto na Nave.",
  "android": {
-  "codigo": 43,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.42/PedroOS.apk",
-  "tamanho": 29823836,
-  "sha256": "facaa73e5a52afb484902dc44ae376725a4a63cacd662ad410b3032d0dee1c01"
+  "codigo": 44,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.43/PedroOS.apk",
+  "tamanho": 29844481,
+  "sha256": "52ca30644086667dccff2711a76aecb2a57e513cb811405a75bf50eb9d91bd07"
  },
  "windows": {
-  "codigo": 43,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.42/PedroOS-windows.zip",
-  "tamanho": 41311945,
-  "sha256": "8073aa44d53a549c81481300e681a1f02565168f69a2cea50515ca95ac2da7b6"
+  "codigo": 44,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.43/PedroOS-windows.zip",
+  "tamanho": 41334266,
+  "sha256": "9d2a577d234be0691fa74495c17c2e99d9609a9b1c57831e0fae156f755f7c5e"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
