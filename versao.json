@@ -1,18 +1,18 @@
 {
- "versao": "1.44",
- "codigo": 45,
- "notas": "Jogar junto pela internet: a lista mostra quem está no mesmo Wi-Fi e quem está online.",
+ "versao": "1.45",
+ "codigo": 46,
+ "notas": "Jogando em dupla, cada nave tem a sua arma, escudo e bombas. Convite volta a funcionar depois de a conexão cair.",
  "android": {
-  "codigo": 45,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.44/PedroOS.apk",
-  "tamanho": 29861034,
-  "sha256": "74100585e8bcba089028e581118304b996f15366ebfac04b4aa7a007e17ecc2e"
+  "codigo": 46,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.45/PedroOS.apk",
+  "tamanho": 29856938,
+  "sha256": "74c065ab4c1c21259b6477f313b95bd4cb905e21c9b34259298b9e6c4f540f43"
  },
  "windows": {
-  "codigo": 45,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.44/PedroOS-windows.zip",
-  "tamanho": 41348496,
-  "sha256": "34d1473e27c9f0241a93ab7161e541d53b4527598e9fd735355fe0e25a91d085"
+  "codigo": 46,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.45/PedroOS-windows.zip",
+  "tamanho": 41346215,
+  "sha256": "b6810710f43254d8b58492552e06b3df6e4f4e4fd5e0e19cd0458f0519899e8a"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
