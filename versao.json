@@ -1,18 +1,18 @@
 {
- "versao": "1.48",
- "codigo": 49,
- "notas": "A tela inicial da Nave agora cabe em telas pequenas (botões não somem mais).",
+ "versao": "1.49",
+ "codigo": 50,
+ "notas": "Jogar junto agora é uma sala de até 8 naves: cada um com suas vidas, armas e pontos, fantasminha para quem cair, e dá para entrar no meio.",
  "android": {
-  "codigo": 49,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.48/PedroOS.apk",
-  "tamanho": 33252809,
-  "sha256": "125527fc546b63ab2a214cf86e7ae76ac1259501f54721f395303d7926ea16c8"
+  "codigo": 50,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.49/PedroOS.apk",
+  "tamanho": 33277385,
+  "sha256": "5eb17be54a169dba560c19d7d132ebd8f663a81d1f3ea6b1f8602ca4e07b9bd2"
  },
  "windows": {
-  "codigo": 49,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.48/PedroOS-windows.zip",
-  "tamanho": 42967164,
-  "sha256": "6adad28acee6979970a2c721fe381e9c4e98abf3ce6f26e197becebf6407cbba"
+  "codigo": 50,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.49/PedroOS-windows.zip",
+  "tamanho": 42991018,
+  "sha256": "c1a53c06096680f198c09f325262825636d1c8bbbbbc1c59e44ebbb189e527d0"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
