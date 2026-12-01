@@ -1,18 +1,18 @@
 {
- "versao": "1.50",
- "codigo": 51,
- "notas": "No Jogar junto dá para escolher o grupo de fases; quem não tem o grupo baixa na hora. No fim das fases, a Nave oferece baixar o próximo grupo.",
+ "versao": "1.51",
+ "codigo": 52,
+ "notas": "Na sala dá para falar: balõezinhos em cima da nave. O desktop agora fica escondido na missão por padrão.",
  "android": {
-  "codigo": 51,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.50/PedroOS.apk",
-  "tamanho": 33289842,
-  "sha256": "07c81fe62dd6c990466dfa303fc831a77a791b0bcae3b80eb0337311c8c078d3"
+  "codigo": 52,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.51/PedroOS.apk",
+  "tamanho": 33298199,
+  "sha256": "2ec90e265397a3357c8cc1b6955c709c5ef23aca2fb7a4c548e16363c42af928"
  },
  "windows": {
-  "codigo": 51,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.50/PedroOS-windows.zip",
-  "tamanho": 43001241,
-  "sha256": "9d697a83a31d30d18366f6d452cce78adb9facc50b9e97bf3523736077c0f831"
+  "codigo": 52,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.51/PedroOS-windows.zip",
+  "tamanho": 43009206,
+  "sha256": "60268af9b62285855842711ff313e0bc2118a56b0e502889d78d9e54ef03b7e1"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
