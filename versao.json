@@ -1,18 +1,24 @@
 {
- "versao": "1.52",
- "codigo": 53,
- "notas": "Na sala: reviver o amigo fantasma, combo da equipe, dar power-up, marcar um lugar e placar da equipe. Mais power-ups sem o desktop, e os do fim da fase não se perdem mais.",
+ "versao": "1.53",
+ "codigo": 54,
+ "notas": "Agora tem PedroOS para Linux também (página de baixar).",
  "android": {
-  "codigo": 53,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.52/PedroOS.apk",
+  "codigo": 54,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.53/PedroOS.apk",
   "tamanho": 33310487,
-  "sha256": "e233af6cbf631148a0100cd85d8bc747907a393232df1bd609e7b72fb9eb1104"
+  "sha256": "3c39848733b03f1d690deedb2b2840524c88afd831b733b3bd95af16968625e1"
  },
  "windows": {
-  "codigo": 53,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.52/PedroOS-windows.zip",
-  "tamanho": 43021941,
-  "sha256": "bf7f2f9b0ef7b996578363648b6d9f349d9f542d1fef90744c4277b9879c0d07"
+  "codigo": 54,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.53/PedroOS-windows.zip",
+  "tamanho": 43022458,
+  "sha256": "6248690ea18146b1236f6d264dde5e187ed12b4322f3051b127c984c74cf3e36"
+ },
+ "linux": {
+  "codigo": 54,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.53/PedroOS-linux.zip",
+  "tamanho": 33585018,
+  "sha256": "15da8efaef3a68b39eb44bd319fb06d8ab2a03a5a9e6ed0e81b952d5737e2afb"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
