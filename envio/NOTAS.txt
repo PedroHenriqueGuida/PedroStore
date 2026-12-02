@@ -1,0 +1,1 @@
+Nave da Play: sem barra de título, botão Sair com confirmação, sem direcional. Ajustes de testes.
