@@ -1,24 +1,36 @@
 {
- "versao": "1.53",
- "codigo": 54,
- "notas": "Agora tem PedroOS para Linux também (página de baixar).",
+ "versao": "1.54",
+ "codigo": 55,
+ "notas": "Versões de 32 bits para computadores antigos (Windows e Linux), na página de baixar.",
  "android": {
-  "codigo": 54,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.53/PedroOS.apk",
+  "codigo": 55,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.54/PedroOS.apk",
   "tamanho": 33310487,
-  "sha256": "3c39848733b03f1d690deedb2b2840524c88afd831b733b3bd95af16968625e1"
+  "sha256": "909c0f4dfea82e638c32c220bcf942e9cbfe19f14ffe060efdd4c397d657003b"
  },
  "windows": {
-  "codigo": 54,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.53/PedroOS-windows.zip",
-  "tamanho": 43022458,
-  "sha256": "6248690ea18146b1236f6d264dde5e187ed12b4322f3051b127c984c74cf3e36"
+  "codigo": 55,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.54/PedroOS-windows.zip",
+  "tamanho": 43022701,
+  "sha256": "1b69a90e4a06db3893f96c1a8de93a07554b1c49b9be45ded4c87643dda96cf7"
  },
  "linux": {
-  "codigo": 54,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.53/PedroOS-linux.zip",
-  "tamanho": 33585018,
-  "sha256": "15da8efaef3a68b39eb44bd319fb06d8ab2a03a5a9e6ed0e81b952d5737e2afb"
+  "codigo": 55,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.54/PedroOS-linux.zip",
+  "tamanho": 33585225,
+  "sha256": "1f98eabf820b0c0316c4415d414fca6e535ea7b92568df6165e373b08c622e9e"
+ },
+ "windows32": {
+  "codigo": 55,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.54/PedroOS-windows32.zip",
+  "tamanho": 44610873,
+  "sha256": "3d97604b93d05227135b9cd02493f5fe2163c3981c86aff90c3eed135cfbe7e5"
+ },
+ "linux32": {
+  "codigo": 55,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.54/PedroOS-linux32.zip",
+  "tamanho": 34183821,
+  "sha256": "21dd7f8cac97a77eab8069a6a06645b67e5948fed61f1e89b0955dd4a5e5eaa7"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
