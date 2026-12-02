@@ -22,7 +22,9 @@ jobs:
           NOTAS="$(cat envio/NOTAS.txt 2>/dev/null || echo "PedroOS $VER")"
           gh release delete "$VER" --yes --cleanup-tag 2>/dev/null || true
           ARQS="envio/PedroOS.apk envio/PedroOS-windows.zip"
-          [ -f envio/PedroOS-linux.zip ] && ARQS="$ARQS envio/PedroOS-linux.zip"
+          for f in PedroOS-linux.zip PedroOS-windows32.zip PedroOS-linux32.zip; do
+            [ -f "envio/$f" ] && ARQS="$ARQS envio/$f"
+          done
           gh release create "$VER" $ARQS \
             --title "PedroOS $VER" --notes "$NOTAS" --latest --target "$GITHUB_SHA"
       - name: Apagar o ramo temporário
