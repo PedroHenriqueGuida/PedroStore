@@ -1,36 +1,36 @@
 {
- "versao": "1.57",
- "codigo": 58,
- "notas": "Brilho nos tiros, explosões, bombas e no chefão da Nave (pode desligar em Ajustes).",
+ "versao": "1.58",
+ "codigo": 59,
+ "notas": "Nave: toque numa arma do inventário para trocar (a outra fica pausada); toque na que está em uso para voltar ao tiro normal.",
  "android": {
-  "codigo": 58,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.57/PedroOS.apk",
-  "tamanho": 33322946,
-  "sha256": "d216820074f2e7deaa176a7acddd04d85822be829c4f56a69f9df13e48f4d563"
+  "codigo": 59,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.58/PedroOS.apk",
+  "tamanho": 33327042,
+  "sha256": "d658a9fa6cc08c0afe97783cf623d23609233f47a0574efd845acc0b85dc9095"
  },
  "windows": {
-  "codigo": 58,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.57/PedroOS-windows.zip",
-  "tamanho": 43118958,
-  "sha256": "9931f747902b9944da98b440ec9afb5a1ecc3413de06fb5672ca9bb74fcfa6dc"
+  "codigo": 59,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.58/PedroOS-windows.zip",
+  "tamanho": 43123077,
+  "sha256": "9718adf9385264910252527627fe7433ee815d1dc6a964ce63262d3cc19a218f"
  },
  "linux": {
-  "codigo": 58,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.57/PedroOS-linux.zip",
-  "tamanho": 33681582,
-  "sha256": "f0acca18d147a221e9666a404b8dd93a2098bcd1934b25e75806d5bf1f294071"
+  "codigo": 59,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.58/PedroOS-linux.zip",
+  "tamanho": 33685548,
+  "sha256": "9b5c362fbf562b0af57eb134fdcc4e88f74bec830fe17d73bfb8d6f091bf9bac"
  },
  "windows32": {
-  "codigo": 58,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.57/PedroOS-windows32.zip",
-  "tamanho": 44707274,
-  "sha256": "186398a5e56a381b9dcdb03a42e4ab9826429ce0d42b42ca88870dca6f470505"
+  "codigo": 59,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.58/PedroOS-windows32.zip",
+  "tamanho": 44711351,
+  "sha256": "35e6f73cd127a168b9270061904f895f9dc65240fa0cb5d6120ddb10f62e47de"
  },
  "linux32": {
-  "codigo": 58,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.57/PedroOS-linux32.zip",
-  "tamanho": 34280144,
-  "sha256": "c1ed912edf2a170806a64fcbc579f6ba3ffd60051d324bdad60fad8680aedf1d"
+  "codigo": 59,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.58/PedroOS-linux32.zip",
+  "tamanho": 34284126,
+  "sha256": "716c04567fca7d56669eb98a8206c6786a6a52c854762995f3ab07fce4b5eae0"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
