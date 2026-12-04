@@ -1,36 +1,36 @@
 {
- "versao": "1.60",
- "codigo": 61,
- "notas": "Nave: 4 power-ups novos: Robôs (braços articulados), Ajudante guiado (arraste com o dedo), Escudo refletor e Canhão (segure e solte).",
+ "versao": "1.61",
+ "codigo": 62,
+ "notas": "Missões: Grupo 3 — fase bônus Ferro-velho Espacial e 5 fases novas (Cometa, Buraco Negro, Planeta de Amônia, Cinturão de Kuiper e Nave-mãe Suprema).",
  "android": {
-  "codigo": 61,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.60/PedroOS.apk",
-  "tamanho": 33339330,
-  "sha256": "c6bfdfb9e130f4f01ed31508f612b9f5b07e9f7cb7047b740e9e1d0d3c438c49"
+  "codigo": 62,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.61/PedroOS.apk",
+  "tamanho": 33355793,
+  "sha256": "ee45a3783278fffaf47cceb5c1152a2e21b2e6a3bd978aea2b9cda324ee3f2b7"
  },
  "windows": {
-  "codigo": 61,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.60/PedroOS-windows.zip",
-  "tamanho": 43137751,
-  "sha256": "295c398b537fd4f16cefa08ae08ad3e6cdb79fd50af51fbf1881afbcfb3a8b17"
+  "codigo": 62,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.61/PedroOS-windows.zip",
+  "tamanho": 43153942,
+  "sha256": "b4fe149e40ee459a66998260400832526074cf4859e476ade0df89e4ef40f2f1"
  },
  "linux": {
-  "codigo": 61,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.60/PedroOS-linux.zip",
-  "tamanho": 33700308,
-  "sha256": "336725462ea684cdbcd57f8cd89e6c9a005447b62e98c4239af31778eda64f07"
+  "codigo": 62,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.61/PedroOS-linux.zip",
+  "tamanho": 33716549,
+  "sha256": "920f2dd9e6efdb47134444f364e2372d7943feb992180c3eb6afb1a2f59f77dd"
  },
  "windows32": {
-  "codigo": 61,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.60/PedroOS-windows32.zip",
-  "tamanho": 44725844,
-  "sha256": "fa10519ef86f0da8f0bae019444282ef8a5d955a6184246e3acd361c27d49683"
+  "codigo": 62,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.61/PedroOS-windows32.zip",
+  "tamanho": 44742168,
+  "sha256": "0512f82e5e742e75676606ba5680826fbe9f04bd999c57410bab8a67cd294c20"
  },
  "linux32": {
-  "codigo": 61,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.60/PedroOS-linux32.zip",
-  "tamanho": 34298873,
-  "sha256": "21e879c9ebbfcea49f456d47d3cf45c2da34108d283004b64e9765da5de82943"
+  "codigo": 62,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.61/PedroOS-linux32.zip",
+  "tamanho": 34315129,
+  "sha256": "420d7f83309c6429c39fe739aa0fa20eaa3db9fe68471923e5a6f5da9f4304dc"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
