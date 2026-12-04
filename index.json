@@ -183,6 +183,20 @@
    ],
    "pacote": "pacotes/missoes2-1.1.pedroapp",
    "sha256": "d94a6845b6b6a3cdc8920d45f3f8f1e2d8c6a612a64d3c05675f5ca032c6f1b3"
+  },
+  {
+   "id": "missoes3",
+   "nome": "Missões: Grupo 3",
+   "versao": "1.0",
+   "autor": "Pedro",
+   "categoria": "Jogos",
+   "descricao": "Mais missões para a Nave: a fase bônus Ferro-velho Espacial e 5 fases novas (Cometa, Buraco Negro, Planeta de Amônia, Cinturão de Kuiper e Nave-mãe Suprema). Cada fase mexe no cenário: gelo cruzando a tela, gravidade que entorta os tiros, chuva ácida, asteroides e lasers. 9 alienígenas novos, 5 chefões e os inimigos das fases passadas. Aparece no botão Missão da Nave.",
+   "permissoes": [
+    "world",
+    "som"
+   ],
+   "pacote": "missoes3-1.0.pedroapp",
+   "sha256": "39c39bd2551ca38da15c4588100231d60ebf72c0cc9372cdf22f4576c5434e48"
   }
  ]
 }
