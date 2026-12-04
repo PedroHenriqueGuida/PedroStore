@@ -1,0 +1,1 @@
+Nave: 4 power-ups novos: Robôs (braços articulados), Ajudante guiado (arraste com o dedo), Escudo refletor e Canhão (segure e solte).
