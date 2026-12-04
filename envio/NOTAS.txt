@@ -1,0 +1,1 @@
+Nave: toque numa arma do inventário para trocar (a outra fica pausada); toque na que está em uso para voltar ao tiro normal.
