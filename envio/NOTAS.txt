@@ -1,0 +1,1 @@
+Jogo em grupo: a mira automática de quem foi convidado ficou certeira (não erra mais por causa do atraso da rede).
