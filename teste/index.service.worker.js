@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796673025|3828676';
+const CACHE_VERSION = '1796678196|8476977';
 /** @type {string} */
 const CACHE_PREFIX = 'PedroOS-teste-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
