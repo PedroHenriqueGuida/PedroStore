@@ -1,36 +1,36 @@
 {
- "versao": "1.63",
- "codigo": 64,
- "notas": "Nave: melhorias internas.",
+ "versao": "1.64",
+ "codigo": 65,
+ "notas": "Fases com fundos em camadas que se mexem e brilham, inimigos com volume, chefão Devorador mais desafiador e o fim de jogo não trava mais.",
  "android": {
-  "codigo": 64,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.63/PedroOS.apk",
-  "tamanho": 33359889,
-  "sha256": "5fd83673b94eb81380563021202baf18fa43f37f5e1f47b17a2e6778a4481aa5"
+  "codigo": 65,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.64/PedroOS.apk",
+  "tamanho": 33632347,
+  "sha256": "a36f21199fd4b4019224a9f059be1279218f4287226ebf93e29d375a1547f78c"
  },
  "windows": {
-  "codigo": 64,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.63/PedroOS-windows.zip",
-  "tamanho": 43156181,
-  "sha256": "f5cb7c1b9edfd004c8b562ce5cdbf245fee2128a022ada8564b3760e5c00298b"
+  "codigo": 65,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.64/PedroOS-windows.zip",
+  "tamanho": 43409181,
+  "sha256": "c9682eb6979a926564338ba95d881d307eb76439b04510faa5412ffa6f5d53a7"
  },
  "linux": {
-  "codigo": 64,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.63/PedroOS-linux.zip",
-  "tamanho": 33718682,
-  "sha256": "f983ee541053883f0931aba69fbcd2d237447a2b428c5308ffde3e52c2c2ec3d"
+  "codigo": 65,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.64/PedroOS-linux.zip",
+  "tamanho": 33971605,
+  "sha256": "9d725116d3a0952c8c4a37d28be3b364718e8330a8ca0df9f841f329d3ef3ed6"
  },
  "windows32": {
-  "codigo": 64,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.63/PedroOS-windows32.zip",
-  "tamanho": 44744366,
-  "sha256": "ec8cb86c93ff96e866ea24d10ace80de0c2c7b9dbf935a155c40e46c99361a2e"
+  "codigo": 65,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.64/PedroOS-windows32.zip",
+  "tamanho": 44997325,
+  "sha256": "125815aa5f02cc7a91ea8f5e4ac2784a6060c21ddb0f6eccd3d45858381da789"
  },
  "linux32": {
-  "codigo": 64,
-  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.63/PedroOS-linux32.zip",
-  "tamanho": 34317249,
-  "sha256": "8932c143526f2868d8c1e22b3fc026008f455400fde8923dd1b0bac807f8dce6"
+  "codigo": 65,
+  "url": "https://github.com/PedroHenriqueGuida/PedroStore/releases/download/v1.64/PedroOS-linux32.zip",
+  "tamanho": 34570164,
+  "sha256": "a1b37727385d1ce4c7e8a754ed4b6c1d798733275bf9997a3949a911cc24dd81"
  },
  "baixar": "https://pedrohenriqueguida.github.io/PedroStore/baixar/"
 }
