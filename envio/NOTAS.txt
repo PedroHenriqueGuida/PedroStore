@@ -1,0 +1,1 @@
+Jogo mais leve: fases bônus e chuva de itens dos chefões sem travar, fundos e sombras otimizados.
