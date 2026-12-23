@@ -30,32 +30,36 @@
 <body>
 <main>
 <h1>Sinuca Brasileira — Política de Privacidade</h1>
-<p class="sub">App "Sinuca Brasileira" (io.github.pedrohenriqueguida.sinuca), de Pedro Henrique Guida. Última atualização: 20 de dezembro de 2026.</p>
+<p class="sub">App "Sinuca Brasileira" (io.github.pedrohenriqueguida.sinuca), de Pedro Henrique Guida. Última atualização: 23 de dezembro de 2026.</p>
 
-<p>O jogo não tem contas, anúncios nem ferramentas de análise ou rastreamento, e não pede localização, contatos, câmera, microfone nem arquivos. Nenhum dado é enviado para servidores do desenvolvedor nem de terceiros.</p>
+<p>O jogo não tem contas, anúncios nem ferramentas de análise ou rastreamento, e não pede localização, contatos, câmera, microfone nem arquivos. Fora do modo online, nada sai do seu aparelho.</p>
 
 <h2>O que fica só no seu aparelho</h2>
 <ul>
-  <li>As opções do jogo: modalidade, vista da mesa, cor do pano, bolão, replay e som.</li>
+  <li>As opções do jogo: modalidade, vista da mesa, cor do pano, bolão, replay, som, fundo do boteco, taco, adversário e o seu apelido.</li>
+  <li>Estatísticas e conquistas, e a partida salva para continuar depois.</li>
+  <li>Um código aleatório desta instalação (gerado pelo próprio jogo, não é o identificador do aparelho nem de publicidade).</li>
 </ul>
 
-<h2>Jogar online (mesma rede Wi-Fi)</h2>
+<h2>Jogar online (opcional)</h2>
 <ul>
-  <li>No modo online, um aparelho cria a sala e o outro entra digitando o endereço de rede (IP) dele. A conexão é direta entre os dois aparelhos, sem passar por servidores na internet.</li>
-  <li>Durante a partida, os aparelhos trocam só dados do jogo: as tacadas (ângulo, força e efeito), a posição das bolas, a mira e o placar. Não há chat nem texto livre.</li>
-  <li>Nada disso é guardado depois que a partida termina.</li>
+  <li><b>Mesma rede Wi-Fi:</b> a sala é anunciada só na rede local e a partida vai direto de um aparelho para o outro, sem servidores na internet.</li>
+  <li><b>Pela internet:</b> para encontrar o adversário, o jogo usa o serviço Supabase Realtime (supabase.com). Enquanto você está no menu online, ele recebe o seu <b>apelido</b>, o <b>código aleatório da instalação</b> e, se você abrir uma sala, o código da sala e a modalidade, para mostrar a sala aos outros jogadores. Como em qualquer conexão de internet, o serviço também vê o endereço IP. Nada disso é guardado: só existe enquanto você está conectado.</li>
+  <li>Quando a partida começa, os aparelhos tentam se ligar diretamente (WebRTC, criptografado). Se não der, as mensagens do jogo passam pelo mesmo serviço, também sem serem guardadas.</li>
+  <li>Durante a partida, os aparelhos trocam só dados do jogo: as tacadas, a posição das bolas, a mira, o placar e reações prontas ("Boa!", "Sorte!"...). Não há chat nem texto livre além do apelido.</li>
+  <li>Se você não usar o modo online, nada disso é enviado.</li>
 </ul>
 
 <h2>Crianças</h2>
-<p>O jogo não pede nem coleta nenhum dado pessoal.</p>
+<p>O jogo não pede dados pessoais. No online, use um apelido que não seja o seu nome completo.</p>
 
 <h2>Apagar seus dados</h2>
-<p>Ao desinstalar o app, as opções guardadas no aparelho são apagadas. Para dúvidas sobre privacidade, abra um pedido em <a href="https://github.com/PedroHenriqueGuida/PedroStore/issues">github.com/PedroHenriqueGuida/PedroStore/issues</a>.</p>
+<p>Ao desinstalar o app, tudo o que fica no aparelho é apagado. Os dados do online não são guardados em lugar nenhum. Para dúvidas sobre privacidade, abra um pedido em <a href="https://github.com/PedroHenriqueGuida/PedroStore/issues">github.com/PedroHenriqueGuida/PedroStore/issues</a>.</p>
 
 <hr>
 <div class="en">
 <h2>English summary</h2>
-<p>No accounts, ads, analytics or tracking, and no data is sent to the developer or to third parties. Game options are stored only on your device. Online play works on the same Wi-Fi network: one device hosts and the other connects to its local IP address directly; only game data (shots, ball positions, aim and score) is exchanged, with no chat, and nothing is kept after the match. Uninstalling the app deletes the stored options. Questions: <a href="https://github.com/PedroHenriqueGuida/PedroStore/issues">github.com/PedroHenriqueGuida/PedroStore/issues</a>.</p>
+<p>No accounts, ads, analytics or tracking. Options, stats, achievements, the saved match, your nickname and a random install code stay on your device. Online play is optional: on the same Wi-Fi it is direct between devices; over the internet the game uses Supabase Realtime to list rooms, which receives your nickname, the random install code and room code (and, like any connection, your IP address) only while you are connected, and stores nothing. Matches use a direct encrypted WebRTC link when possible, otherwise game messages are relayed by the same service without being stored. Uninstalling the app deletes everything on the device. Questions: <a href="https://github.com/PedroHenriqueGuida/PedroStore/issues">github.com/PedroHenriqueGuida/PedroStore/issues</a>.</p>
 </div>
 </main>
 </body>
