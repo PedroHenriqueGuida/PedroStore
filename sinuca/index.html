@@ -89,7 +89,7 @@
 <script>
   fetch("versao.json?t=" + Date.now()).then(r => r.json()).then(v => {
     document.getElementById("ver").textContent = "Versão " + v.nome;
-    if (v.novidades) document.getElementById("notas").textContent = v.novidades;
+    if (v.novidades) document.getElementById("notas").textContent = v.novidades.replace(/^Versão [0-9.]+:\s*/, "");
   }).catch(() => {});
 </script>
 </body>
