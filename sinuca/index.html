@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinuca Brasileira — baixar</title>
+<meta name="description" content="Sinuca brasileira e bola 8 de boteco: contra o computador, online e no Wi-Fi. Campeonatos regionais com 15 bares e briga de bar.">
+<link rel="icon" href="loja/icone_512.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #f4efe2;
+    background:
+      radial-gradient(circle at 15% 10%, rgba(40, 140, 80, .35), transparent 45%),
+      radial-gradient(circle at 90% 80%, rgba(200, 120, 40, .22), transparent 45%),
+      #0b1a10;
+  }
+  main { width: min(640px, 94vw); margin: 0 auto; padding: 28px 0 48px; }
+  .topo { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  .topo img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
+  h1 { margin: 0; font-size: 2rem; color: #f2c12e; letter-spacing: .02em; }
+  .sub { margin: 4px 0 0; opacity: .8; line-height: 1.35; }
+  .destaque { width: 100%; border-radius: 16px; display: block; margin: 8px 0 18px; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+  a.btn {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin: 12px 0; padding: 18px 20px; border-radius: 14px; text-decoration: none;
+    color: #fff; font-weight: 700; font-size: 1.15rem; min-height: 64px;
+    background: rgba(60, 200, 110, .2); border: 2px solid rgba(80, 220, 130, .75);
+  }
+  a.btn:hover, a.btn:focus { background: rgba(60, 200, 110, .35); }
+  a.btn.alt { background: rgba(242, 193, 46, .12); border-color: rgba(242, 193, 46, .6); }
+  a.btn small { font-weight: 400; opacity: .75; font-size: .9rem; text-align: right; }
+  h2 { margin: 28px 0 8px; font-size: 1.2rem; color: #f2c12e; }
+  ul { margin: 0; padding-left: 20px; line-height: 1.6; }
+  .telas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+  .telas img { width: 100%; border-radius: 10px; display: block; }
+  .ver { margin-top: 22px; font-size: .95rem; opacity: .8; }
+  .notas { margin-top: 4px; font-size: .95rem; opacity: .9; line-height: 1.4; }
+  .dica { margin-top: 16px; font-size: .85rem; opacity: .6; line-height: 1.45; }
+  .dica a { color: #f2c12e; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <img src="loja/icone_512.png" alt="Ícone do Sinuca Brasileira">
+    <div>
+      <h1>Sinuca Brasileira</h1>
+      <p class="sub">Sinuca e bola 8 de boteco, do jeito que se joga no Brasil.</p>
+    </div>
+  </div>
+
+  <img class="destaque" src="loja/destaque.jpg" alt="Mesa de sinuca no boteco">
+
+  <a class="btn" href="https://play.google.com/apps/testing/io.github.pedrohenriqueguida.sinuca">
+    Baixar no Google Play <small>Android • teste fechado</small></a>
+  <a class="btn alt" href="jogar/">
+    Jogar no navegador <small>sem instalar</small></a>
+
+  <div class="ver" id="ver">Versão mais recente</div>
+  <div class="notas" id="notas"></div>
+
+  <h2>O que tem no jogo</h2>
+  <ul>
+    <li>Sinuca brasileira (pares × ímpares, bola 1 no final) e bola 8</li>
+    <li>Contra o computador: 48 adversários, cada um no seu bar</li>
+    <li>Campeonatos regionais: Sul, Sudeste, Centro-Oeste, Norte e Nordeste, com 15 bares</li>
+    <li>Online pela internet e no mesmo Wi-Fi</li>
+    <li>Briga de bar: rebata as garrafas, taças e pratos com o taco</li>
+    <li>Conquistas, tacos e panos para desbloquear</li>
+  </ul>
+
+  <div class="telas">
+    <img src="loja/tela_1_saida.jpg" alt="Saída na sinuca" loading="lazy">
+    <img src="loja/tela_2_isometrica.jpg" alt="Mesa vista de lado" loading="lazy">
+    <img src="loja/tela_3_combo.jpg" alt="Combo de bolas" loading="lazy">
+    <img src="loja/tela_4_zoom.jpg" alt="Zoom na mesa" loading="lazy">
+  </div>
+
+  <p class="dica">
+    O Google Play está em teste fechado: para baixar, seu e-mail precisa estar na lista de testadores.
+    Abra o link, toque em “Tornar-se testador” e depois instale pela Play Store. As atualizações chegam sozinhas.<br>
+    <a href="privacidade.html">Política de privacidade</a>
+  </p>
+</main>
+<script>
+  fetch("versao.json?t=" + Date.now()).then(r => r.json()).then(v => {
+    document.getElementById("ver").textContent = "Versão " + v.nome;
+    if (v.novidades) document.getElementById("notas").textContent = v.novidades;
+  }).catch(() => {});
+</script>
+</body>
+</html>
