@@ -1,0 +1,29 @@
+# Cria o Release das versões de computador do Sinuca Brasileira.
+# Os zips (Windows, Linux, macOS) chegam num ramo temporário "envio-sinuca/X.Y";
+# este robô cria o Release sinuca-X.Y com eles (sem marcar como "última versão",
+# para não atrapalhar os links do PedroOS) e apaga o ramo temporário.
+name: Release do Sinuca
+on:
+  push:
+    branches: ["envio-sinuca/**"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Criar o Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${GITHUB_REF_NAME#envio-sinuca/}"
+          gh release delete "sinuca-$V" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "sinuca-$V" envio/SinucaBrasileira-*.zip \
+            --title "Sinuca Brasileira $V (computador)" \
+            --notes "Sinuca Brasileira para Windows, Linux e macOS. Página: https://pedrohenriqueguida.github.io/PedroStore/sinuca/" \
+            --latest=false --target "$GITHUB_SHA"
+      - name: Apagar o ramo temporário
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${GITHUB_REF_NAME}"
