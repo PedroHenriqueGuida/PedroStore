@@ -41,6 +41,10 @@
   .notas { margin-top: 4px; font-size: .95rem; opacity: .9; line-height: 1.4; }
   .dica { margin-top: 16px; font-size: .85rem; opacity: .6; line-height: 1.45; }
   .dica a { color: #f2c12e; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+  .pc a.btn { font-size: 1.05rem; }
+  .ajuda { font-size: .9rem; opacity: .75; line-height: 1.5; margin: 4px 0 0; }
+  @media (max-width: 480px) { .pc { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -59,6 +63,20 @@
     Baixar no Google Play <small>Android • teste fechado</small></a>
   <a class="btn alt" href="jogar/">
     Jogar no navegador <small>sem instalar</small></a>
+
+  <h2>Baixar para computador</h2>
+  <div class="pc">
+    <a class="btn alt" href="https://github.com/PedroHenriqueGuida/PedroStore/releases/download/sinuca-1.13/SinucaBrasileira-windows.zip">Windows <small>64 bits</small></a>
+    <a class="btn alt" href="https://github.com/PedroHenriqueGuida/PedroStore/releases/download/sinuca-1.13/SinucaBrasileira-windows32.zip">Windows <small>32 bits (PC antigo)</small></a>
+    <a class="btn alt" href="https://github.com/PedroHenriqueGuida/PedroStore/releases/download/sinuca-1.13/SinucaBrasileira-linux.zip">Linux <small>64 bits</small></a>
+    <a class="btn alt" href="https://github.com/PedroHenriqueGuida/PedroStore/releases/download/sinuca-1.13/SinucaBrasileira-linux32.zip">Linux <small>32 bits</small></a>
+    <a class="btn alt" href="https://github.com/PedroHenriqueGuida/PedroStore/releases/download/sinuca-1.13/SinucaBrasileira-linux-arm64.zip">Linux ARM <small>Raspberry Pi 4/5</small></a>
+    <a class="btn alt" href="https://github.com/PedroHenriqueGuida/PedroStore/releases/download/sinuca-1.13/SinucaBrasileira-macos.zip">macOS <small>Intel e Apple</small></a>
+  </div>
+  <p class="ajuda">Descompacte o zip e abra o <b>SinucaBrasileira</b>.<br>
+  <b>Windows:</b> se aparecer "O Windows protegeu o computador", clique em <i>Mais informações</i> → <i>Executar assim mesmo</i>.<br>
+  <b>macOS:</b> na primeira vez, clique com o botão direito no app → <i>Abrir</i> → <i>Abrir</i>.<br>
+  <b>Linux ARM e macOS:</b> o jogo online pela internet ainda não funciona; contra o computador funciona normal.</p>
 
   <div class="ver" id="ver">Versão mais recente</div>
   <div class="notas" id="notas"></div>
